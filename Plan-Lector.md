@@ -17,3 +17,8 @@ El Fuhrer nunca fue procesado ni juzgado, razón por la cual no tuvo cadena algu
 Plan Lector; Hitler y El Nuevo Orden Mundial 
 
 Una vez muerto el perro no se acaba la rabia 
+
+26-02-2024
+Plan Lector: Hitler y El Nuevo Orden Mundial
+
+La antigua monarquía era una forma de gobierno encabezado por el rey 
